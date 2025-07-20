@@ -1,3 +1,8 @@
+
+# Ignore enviorment file
+.env
+
+
 # Logs
 logs
 *.log
